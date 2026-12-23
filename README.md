@@ -1,6 +1,6 @@
 <img src="./assets/ua_logo_green_rgb.png" alt="University of Alberta Logo" width="50%" />
 
-# Autonomous Researcher
+# Research Revisited
 
 [![License: BSD 3-Clause](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](./LICENSE)
 [![Python 3](https://img.shields.io/badge/Python-3-3776AB.svg)](https://www.python.org/)
@@ -17,7 +17,7 @@
 
 ## 📖 Description
 
-**Autonomous Researcher** is an autonomous pipeline that harvests older (1950–1980) US federal research papers and re-simulates their analysis on modern HPC hardware.
+**Research Revisited** is an autonomous pipeline that harvests older (1950–1980) US federal research papers and re-simulates their analysis on modern HPC hardware.
 
 This is **not a reproducibility project**. The target is work whose computation was *infeasible or un-conceived in its era*: hand-integrated equations, graphical solutions, relaxation methods, analyses that stopped at "a digital computer could evaluate this." We run what they couldn't.
 
@@ -45,7 +45,7 @@ This repo holds the pipeline; the corpus lives on Vulcan project storage.
 ### The Pipeline
 
 ```bash
-git clone git@github.com:ualberta-rcg/autonomous-researcher.git
+git clone git@github.com:ualberta-rcg/research-revisited.git
 # pipeline stages land here as they come online — see STATUS.md
 ```
 
